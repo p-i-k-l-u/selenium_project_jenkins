@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="OrangeHRM Suite" parallel="false" thread-count="2">
+
+    <test name="Regression Tests">
+        <classes>
+            <class name="tests.LoginTest"/>
+            <class name="tests.PIMTest"/>
+            <class name="tests.LeaveTest"/>
+            <class name="utils.ExtentTestListener"/>
+        </classes>
+    </test>
+
+</suite>
