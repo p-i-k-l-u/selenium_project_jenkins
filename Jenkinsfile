@@ -9,7 +9,7 @@ pipeline {
     }
 
     tools {
-        jdk 'JDK11'
+        jdk 'JDK17'
         maven 'Maven3'
     }
 
